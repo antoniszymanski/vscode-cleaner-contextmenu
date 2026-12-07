@@ -23,15 +23,12 @@ jobs:
       - name: Build
         run: pnpm build
 
-      - name: Move files
+      - name: Copy LICENSE into dist
         run: cp LICENSE dist
 
-      - name: Push
-        uses: s0/git-publish-subdir-action@develop
-        env:
-          REPO: self
-          BRANCH: dist
-          FOLDER: ./dist
-          MESSAGE: 'build({sha}): "{msg}"'
-          SKIP_EMPTY_COMMITS: true
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish
+        uses: casperdcl/push-dir@v1
+        with:
+          branch: dist
+          dir: dist
+          message: "build: Publish ${{ github.sha }}"
