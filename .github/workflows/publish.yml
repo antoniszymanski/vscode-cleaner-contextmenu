@@ -14,18 +14,11 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: latest
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
+      - name: Set up Node.js and pnpm
+        uses: pnpm/setup@v3
         with:
           version: latest
-
-      - name: Install dependencies
-        run: pnpm install
+          runtime: node@latest
 
       - name: Build
         run: pnpm build
