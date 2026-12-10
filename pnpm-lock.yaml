@@ -19,7 +19,7 @@ importers:
         version: 2.0.9
       clean-css-loader:
         specifier: ^4.2.1
-        version: 4.2.1(loader-utils@3.3.1)(schema-utils@4.8.6)
+        version: 4.2.1(loader-utils@3.3.1)(schema-utils@4.8.7)
       loader-utils:
         specifier: ^3.3.1
         version: 3.3.1
@@ -34,7 +34,7 @@ importers:
         version: 7.0.2009
       schema-utils:
         specifier: ^4.3.3
-        version: 4.8.6
+        version: 4.8.7
       ts-checker-rspack-plugin:
         specifier: ^1.3.1
         version: 1.9.1(@rspack/core@2.3.7)(typescript@7.0.2)
@@ -797,8 +797,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  schema-utils@4.8.6:
-    resolution: {integrity: sha512-p1AakpIb7UaoNejuUDx3I4Szh1rRrTurfbHpdyeUvOLWeZ+2D93xepCWWb1bhA9l/Ca0msnHIxtRAVXknESeHA==}
+  schema-utils@4.8.7:
+    resolution: {integrity: sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==}
     engines: {node: '>= 10.13.0'}
     hasBin: true
     peerDependencies:
@@ -1294,12 +1294,12 @@ snapshots:
     dependencies:
       readdirp: 4.1.2
 
-  clean-css-loader@4.2.1(loader-utils@3.3.1)(schema-utils@4.8.6):
+  clean-css-loader@4.2.1(loader-utils@3.3.1)(schema-utils@4.8.7):
     dependencies:
       clean-css: 5.3.3
     optionalDependencies:
       loader-utils: 3.3.1
-      schema-utils: 4.8.6
+      schema-utils: 4.8.7
 
   clean-css@5.3.3:
     dependencies:
@@ -1398,7 +1398,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  schema-utils@4.8.6:
+  schema-utils@4.8.7:
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
